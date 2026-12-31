@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "onLanguage": "на португальском",
+  "translations": [
+    "es",
+    "en",
+    "fr",
+    "ru"
+  ],
+  "specialLetters": "ã, õ, ç, á, é, ê",
+  "foreignLetters": "[ñìùëïöäåæœß]",
+  "foreignWords": [
+    "ahora",
+    "aquí",
+    "entonces",
+    "gracias",
+    "hacer",
+    "hola",
+    "mañana",
+    "muy",
+    "necesito",
+    "puedo",
+    "quiero",
+    "señor",
+    "también",
+    "tengo",
+    "todavía",
+    "usted",
+    "ustedes"
+  ],
+  "variant": "pt-PT",
+  "script": "latin",
+  "spell": {
+    "target": "pt-pt",
+    "ui": {
+      "en": "en-gb",
+      "ru": "ru"
+    }
+  }
+}
